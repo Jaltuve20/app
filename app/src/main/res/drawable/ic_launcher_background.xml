@@ -4,8 +4,9 @@
     <path android:pathData="M0,0h108v108h-108z">
         <aapt:attr name="android:fillColor">
             <gradient android:startX="0" android:startY="0" android:endX="108" android:endY="108"
-                android:startColor="#7C4DFF" android:endColor="#00B0FF" />
+                android:startColor="#FF4D79" android:endColor="#FF9A5B" />
         </aapt:attr>
     </path>
-    <path android:fillColor="#22FFFFFF" android:pathData="M-10,80 Q40,40 118,70 L118,118 L-10,118z" />
+    <path android:fillColor="#26FFFFFF" android:pathData="M60,-10 Q120,30 118,90 L118,-10z" />
+    <path android:fillColor="#1AFFFFFF" android:pathData="M-10,85 Q30,60 70,118 L-10,118z" />
 </vector>

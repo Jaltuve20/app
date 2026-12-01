@@ -1,7 +1,8 @@
 <resources>
-    <style name="Theme.AppHub" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">#0E0F1A</item>
-        <item name="android:statusBarColor">#0E0F1A</item>
-        <item name="android:navigationBarColor">#0E0F1A</item>
+    <style name="Theme.Remember" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFF6F3</item>
+        <item name="android:statusBarColor">#FFF6F3</item>
+        <item name="android:navigationBarColor">#FFF6F3</item>
+        <item name="android:windowLightStatusBar">true</item>
     </style>
 </resources>

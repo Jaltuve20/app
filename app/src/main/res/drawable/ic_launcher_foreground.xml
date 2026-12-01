@@ -1,9 +1,10 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-    <path android:fillColor="#FFFFFF" android:fillAlpha="0.95"
-        android:pathData="M54,30 L74,41 L74,63 L54,74 L34,63 L34,41z" />
-    <path android:fillColor="#5B3DD6" android:fillAlpha="0.55"
-        android:pathData="M54,30 L74,41 L54,52 L34,41z" />
-    <path android:strokeColor="#5B3DD6" android:strokeWidth="4.5" android:strokeLineCap="round" android:strokeLineJoin="round"
-        android:pathData="M54,46 L54,64 M46,57 L54,65 L62,57" />
+    <!-- polaroid -->
+    <path android:fillColor="#33000000" android:pathData="M35,36 L73,36 L73,78 L35,78z" android:translateY="1.5" />
+    <path android:fillColor="#FFFFFF" android:pathData="M34,33 L74,33 L74,75 L34,75z" />
+    <path android:fillColor="#FFE3EA" android:pathData="M38,37 L70,37 L70,63 L38,63z" />
+    <!-- corazón -->
+    <path android:fillColor="#FF4D79"
+        android:pathData="M54,58 C46,52 41,48 41,44.5 C41,41.5 43.4,40 45.7,40 C49,40 52,41.8 54,44.5 C56,41.8 59,40 62.3,40 C64.6,40 67,41.5 67,44.5 C67,48 62,52 54,58z" />
 </vector>
